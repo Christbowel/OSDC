@@ -1,1 +1,1 @@
-{"id":"GHSA-5974-gfqc-wrcm","axis":"advisories","repo":"contao/contao","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-11-22T15:35:23.662740+00:00"}
+{"id":"GHSA-5974-gfqc-wrcm","axis":"advisories","repo":"contao/contao","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-11-29T16:28:03.791182+00:00"}
