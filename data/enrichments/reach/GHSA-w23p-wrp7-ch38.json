@@ -1,1 +1,1 @@
-{"id":"GHSA-w23p-wrp7-ch38","axis":"advisories","repo":"pimcore/pimcore","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-11-24T19:03:02.834174+00:00"}
+{"id":"GHSA-w23p-wrp7-ch38","axis":"advisories","repo":"pimcore/pimcore","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-02T04:55:21.710147+00:00"}
