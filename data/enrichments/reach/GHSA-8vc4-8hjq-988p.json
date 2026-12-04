@@ -1,1 +1,1 @@
-{"id":"GHSA-8vc4-8hjq-988p","axis":"advisories","repo":"ontola/atomic-server","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-11-26T17:51:32.465704+00:00"}
+{"id":"GHSA-8vc4-8hjq-988p","axis":"advisories","repo":"ontola/atomic-server","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-04T16:19:30.995254+00:00"}
