@@ -1,1 +1,1 @@
-{"id":"GHSA-6xx2-m8wv-756h","axis":"advisories","repo":"getgrav/grav-plugin-api","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-11-26T18:04:08.793989+00:00"}
+{"id":"GHSA-6xx2-m8wv-756h","axis":"advisories","repo":"getgrav/grav-plugin-api","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-04T16:31:49.863052+00:00"}

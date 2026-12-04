@@ -1,1 +1,1 @@
-{"id":"GHSA-93vf-569f-22cq","axis":"advisories","repo":"rhukster/dom-sanitizer","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-11-26T18:07:14.231597+00:00"}
+{"id":"GHSA-93vf-569f-22cq","axis":"advisories","repo":"rhukster/dom-sanitizer","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-04T16:34:58.454882+00:00"}

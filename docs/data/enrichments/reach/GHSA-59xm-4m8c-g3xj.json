@@ -1,1 +1,1 @@
-{"id":"GHSA-59xm-4m8c-g3xj","axis":"advisories","repo":"mineadmin/MineAdmin","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-11-26T17:59:29.329913+00:00"}
+{"id":"GHSA-59xm-4m8c-g3xj","axis":"advisories","repo":"mineadmin/MineAdmin","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-04T16:27:13.355755+00:00"}
