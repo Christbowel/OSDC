@@ -1,1 +1,1 @@
-{"id":"GHSA-q8x4-x7mp-5vg2","axis":"advisories","repo":"elixir-plug/plug_cowboy","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-11-26T18:04:23.620695+00:00"}
+{"id":"GHSA-q8x4-x7mp-5vg2","axis":"advisories","repo":"elixir-plug/plug_cowboy","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-04T16:32:03.714078+00:00"}
