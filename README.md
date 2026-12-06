@@ -1571,7 +1571,7 @@ func CompressWrapper(sysOS *sys.OS, cmd *exec.Cmd, dstPath string, extraAllowedC
 <tr><td>Total advisories</td><td>3455</td></tr>
 <tr><td>Unique patterns</td><td>51</td></tr>
 <tr><td>Pending</td><td>118</td></tr>
-<tr><td>Last updated</td><td>2026-12-05</td></tr>
+<tr><td>Last updated</td><td>2026-12-06</td></tr>
 </table>
 </details>
 <hr>
