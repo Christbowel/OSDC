@@ -1,1 +1,1 @@
-{"id":"GHSA-g7vj-c29h-3h5m","axis":"advisories","repo":"FriendsOfFlarum/oauth","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-11-29T16:28:52.795032+00:00"}
+{"id":"GHSA-g7vj-c29h-3h5m","axis":"advisories","repo":"FriendsOfFlarum/oauth","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-06T16:32:49.152703+00:00"}

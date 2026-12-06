@@ -1,1 +1,1 @@
-{"id":"GHSA-96h3-5x6v-m776","axis":"advisories","repo":"composer/composer","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-11-29T16:28:33.513451+00:00"}
+{"id":"GHSA-96h3-5x6v-m776","axis":"advisories","repo":"composer/composer","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-06T16:32:29.045575+00:00"}

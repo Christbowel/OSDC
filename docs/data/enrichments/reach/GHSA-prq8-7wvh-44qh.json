@@ -1,1 +1,1 @@
-{"id":"GHSA-prq8-7wvh-44qh","axis":"advisories","repo":"ruby-oauth/oauth","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-11-29T16:31:59.529641+00:00"}
+{"id":"GHSA-prq8-7wvh-44qh","axis":"advisories","repo":"ruby-oauth/oauth","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-06T16:35:56.484374+00:00"}

@@ -1,1 +1,1 @@
-{"id":"GHSA-9ff2-p842-45wq","axis":"advisories","repo":"contao/contao","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-11-29T16:28:05.072442+00:00"}
+{"id":"GHSA-9ff2-p842-45wq","axis":"advisories","repo":"contao/contao","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-06T16:32:00.407792+00:00"}
