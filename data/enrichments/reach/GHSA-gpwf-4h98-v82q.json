@@ -1,1 +1,1 @@
-{"id":"GHSA-gpwf-4h98-v82q","axis":"advisories","repo":"DataDog/dd-trace-rs","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-11-29T16:30:11.837175+00:00"}
+{"id":"GHSA-gpwf-4h98-v82q","axis":"advisories","repo":"DataDog/dd-trace-rs","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-06T16:34:06.156250+00:00"}
