@@ -1,1 +1,1 @@
-{"id":"GHSA-mc85-72gr-vm9f","axis":"advisories","repo":"elixir-tesla/tesla","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-02T04:59:59.864050+00:00"}
+{"id":"GHSA-mc85-72gr-vm9f","axis":"advisories","repo":"elixir-tesla/tesla","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-09T22:49:37.331102+00:00"}
