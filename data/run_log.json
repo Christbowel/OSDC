@@ -1,12 +1,12 @@
 {
-  "run_at": "2026-12-09T20:28:30.413925+00:00",
-  "run_number": 3,
-  "fetched": 16,
-  "new": 16,
-  "analyzed": 16,
+  "run_at": "2026-12-10T04:52:27.361354+00:00",
+  "run_number": 1,
+  "fetched": 46,
+  "new": 46,
+  "analyzed": 44,
   "new_patterns": 0,
   "errors": 0,
   "pending": 118,
-  "total_advisories": 3533,
+  "total_advisories": 3577,
   "total_patterns": 51
 }
