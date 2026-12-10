@@ -1,1 +1,1 @@
-{"id":"GHSA-5qm2-87xf-x3ff","axis":"advisories","repo":"faye/permessage-deflate-ruby","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-02T04:53:22.891267+00:00"}
+{"id":"GHSA-5qm2-87xf-x3ff","axis":"advisories","repo":"faye/permessage-deflate-ruby","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-09T22:43:10.846216+00:00"}

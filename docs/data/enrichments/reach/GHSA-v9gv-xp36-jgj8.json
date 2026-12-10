@@ -1,1 +1,1 @@
-{"id":"GHSA-v9gv-xp36-jgj8","axis":"advisories","repo":"rabbitmq/rabbitmq-server","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-02T05:01:46.102899+00:00"}
+{"id":"GHSA-v9gv-xp36-jgj8","axis":"advisories","repo":"rabbitmq/rabbitmq-server","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-09T22:51:17.918447+00:00"}
