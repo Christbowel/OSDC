@@ -1,1 +1,1 @@
-{"id":"GHSA-wvg4-6p58-3gh3","axis":"advisories","repo":"rack/rack","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-03T09:21:32.110052+00:00"}
+{"id":"GHSA-wvg4-6p58-3gh3","axis":"advisories","repo":"rack/rack","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-11T00:33:54.448455+00:00"}

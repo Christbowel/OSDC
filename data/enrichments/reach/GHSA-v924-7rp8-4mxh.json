@@ -1,1 +1,1 @@
-{"id":"GHSA-v924-7rp8-4mxh","axis":"advisories","repo":"rails/rails","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-03T09:21:20.124610+00:00"}
+{"id":"GHSA-v924-7rp8-4mxh","axis":"advisories","repo":"rails/rails","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-11T00:33:42.844972+00:00"}

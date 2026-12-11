@@ -1,1 +1,1 @@
-{"id":"GHSA-gxx9-vxm7-hgrq","axis":"advisories","repo":"vapor/jwt-kit","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-03T09:20:36.262606+00:00"}
+{"id":"GHSA-gxx9-vxm7-hgrq","axis":"advisories","repo":"vapor/jwt-kit","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-11T00:33:04.218135+00:00"}
