@@ -1,1 +1,1 @@
-{"id":"GHSA-f5gc-qxf8-mh9g","axis":"advisories","repo":"pontedilana/php-weasyprint","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-04T16:27:49.752516+00:00"}
+{"id":"GHSA-f5gc-qxf8-mh9g","axis":"advisories","repo":"pontedilana/php-weasyprint","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T00:53:31.960957+00:00"}

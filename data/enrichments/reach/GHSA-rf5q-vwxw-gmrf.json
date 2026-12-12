@@ -1,1 +1,1 @@
-{"id":"GHSA-rf5q-vwxw-gmrf","axis":"advisories","repo":"mtrudel/bandit","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-04T16:30:31.369363+00:00"}
+{"id":"GHSA-rf5q-vwxw-gmrf","axis":"advisories","repo":"mtrudel/bandit","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T00:56:05.320047+00:00"}
