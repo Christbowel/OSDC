@@ -1,1 +1,1 @@
-{"id":"GHSA-cxf4-7mrp-vvpr","axis":"advisories","repo":"thephpleague/flysystem","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-04T16:23:55.248681+00:00"}
+{"id":"GHSA-cxf4-7mrp-vvpr","axis":"advisories","repo":"thephpleague/flysystem","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T00:49:45.384358+00:00"}

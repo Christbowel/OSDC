@@ -1,1 +1,1 @@
-{"id":"GHSA-r6hr-vr92-vv28","axis":"advisories","repo":"PHPCSStandards/PHPCSUtils","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-04T16:23:13.139755+00:00"}
+{"id":"GHSA-r6hr-vr92-vv28","axis":"advisories","repo":"PHPCSStandards/PHPCSUtils","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T00:49:10.661409+00:00"}

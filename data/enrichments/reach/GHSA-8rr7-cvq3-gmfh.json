@@ -1,1 +1,1 @@
-{"id":"GHSA-8rr7-cvq3-gmfh","axis":"advisories","repo":"thephpleague/commonmark","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-04T16:25:50.316473+00:00"}
+{"id":"GHSA-8rr7-cvq3-gmfh","axis":"advisories","repo":"thephpleague/commonmark","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T00:51:30.586139+00:00"}
