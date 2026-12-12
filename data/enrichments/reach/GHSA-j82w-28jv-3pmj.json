@@ -1,1 +1,1 @@
-{"id":"GHSA-j82w-28jv-3pmj","axis":"advisories","repo":"sporkmonger/addressable","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-05T16:33:49.260326+00:00"}
+{"id":"GHSA-j82w-28jv-3pmj","axis":"advisories","repo":"sporkmonger/addressable","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T23:21:34.897533+00:00"}
