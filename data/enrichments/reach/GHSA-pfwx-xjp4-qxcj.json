@@ -1,1 +1,1 @@
-{"id":"GHSA-pfwx-xjp4-qxcj","axis":"advisories","repo":"ontola/atomic-server","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-04T16:19:30.994755+00:00"}
+{"id":"GHSA-pfwx-xjp4-qxcj","axis":"advisories","repo":"ontola/atomic-server","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T00:45:25.639350+00:00"}
