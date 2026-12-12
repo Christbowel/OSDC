@@ -1,1 +1,1 @@
-{"id":"GHSA-9966-43cq-4mpr","axis":"advisories","repo":"laravel/framework","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-04T16:19:17.456085+00:00"}
+{"id":"GHSA-9966-43cq-4mpr","axis":"advisories","repo":"laravel/framework","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T00:45:12.857501+00:00"}

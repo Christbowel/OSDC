@@ -1,1 +1,1 @@
-{"id":"GHSA-gvpq-g4gw-8p4x","axis":"advisories","repo":"laravel/framework","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-04T16:19:16.767539+00:00"}
+{"id":"GHSA-gvpq-g4gw-8p4x","axis":"advisories","repo":"laravel/framework","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T00:45:12.179493+00:00"}

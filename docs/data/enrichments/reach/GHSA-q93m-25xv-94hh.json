@@ -1,1 +1,1 @@
-{"id":"GHSA-q93m-25xv-94hh","axis":"advisories","repo":"TYPO3/typo3","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-04T16:29:07.534468+00:00"}
+{"id":"GHSA-q93m-25xv-94hh","axis":"advisories","repo":"TYPO3/typo3","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T00:54:44.050871+00:00"}

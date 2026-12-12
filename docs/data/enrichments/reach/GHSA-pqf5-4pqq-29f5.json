@@ -1,1 +1,1 @@
-{"id":"GHSA-pqf5-4pqq-29f5","axis":"advisories","repo":"rust-openssl/rust-openssl","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-04T16:32:56.166744+00:00"}
+{"id":"GHSA-pqf5-4pqq-29f5","axis":"advisories","repo":"rust-openssl/rust-openssl","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T00:58:27.511893+00:00"}
