@@ -1,1 +1,1 @@
-{"id":"GHSA-63hm-g96r-2m2q","axis":"advisories","repo":"laravel/framework","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-05T16:33:39.779902+00:00"}
+{"id":"GHSA-63hm-g96r-2m2q","axis":"advisories","repo":"laravel/framework","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T23:21:27.542330+00:00"}
