@@ -1582,7 +1582,7 @@
 <tr><td>Total advisories</td><td>3649</td></tr>
 <tr><td>Unique patterns</td><td>51</td></tr>
 <tr><td>Pending</td><td>118</td></tr>
-<tr><td>Last updated</td><td>2026-12-16</td></tr>
+<tr><td>Last updated</td><td>2026-12-17</td></tr>
 </table>
 </details>
 <hr>
