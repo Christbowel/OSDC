@@ -1,1 +1,1 @@
-{"id":"GHSA-fxf7-vhh8-7vpq","axis":"advisories","repo":"cakephp/cakephp","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T00:51:17.959292+00:00"}
+{"id":"GHSA-fxf7-vhh8-7vpq","axis":"advisories","repo":"cakephp/cakephp","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-19T13:37:30.040839+00:00"}
