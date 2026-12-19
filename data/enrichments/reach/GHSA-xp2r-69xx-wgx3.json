@@ -1,1 +1,1 @@
-{"id":"GHSA-xp2r-69xx-wgx3","axis":"advisories","repo":"silverstripe/silverstripe-assets","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T00:45:08.104827+00:00"}
+{"id":"GHSA-xp2r-69xx-wgx3","axis":"advisories","repo":"silverstripe/silverstripe-assets","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-19T13:31:24.453920+00:00"}
