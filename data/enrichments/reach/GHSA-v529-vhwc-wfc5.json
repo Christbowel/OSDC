@@ -1,1 +1,1 @@
-{"id":"GHSA-v529-vhwc-wfc5","axis":"advisories","repo":"OpenC3/cosmos","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T00:58:16.617258+00:00"}
+{"id":"GHSA-v529-vhwc-wfc5","axis":"advisories","repo":"OpenC3/cosmos","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-19T13:44:20.168329+00:00"}

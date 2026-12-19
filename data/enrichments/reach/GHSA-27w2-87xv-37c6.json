@@ -1,1 +1,1 @@
-{"id":"GHSA-27w2-87xv-37c6","axis":"advisories","repo":"nimiq/core-rs-albatross","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T00:56:19.672899+00:00"}
+{"id":"GHSA-27w2-87xv-37c6","axis":"advisories","repo":"nimiq/core-rs-albatross","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-19T13:42:30.456564+00:00"}
