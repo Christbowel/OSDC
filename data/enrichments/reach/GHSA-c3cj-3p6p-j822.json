@@ -1,1 +1,1 @@
-{"id":"GHSA-c3cj-3p6p-j822","axis":"advisories","repo":"janephp/janephp","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T23:20:25.261916+00:00"}
+{"id":"GHSA-c3cj-3p6p-j822","axis":"advisories","repo":"janephp/janephp","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-20T13:42:54.284395+00:00"}

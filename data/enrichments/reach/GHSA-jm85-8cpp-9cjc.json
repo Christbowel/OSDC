@@ -1,1 +1,1 @@
-{"id":"GHSA-jm85-8cpp-9cjc","axis":"advisories","repo":"adminneo-org/adminneo","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T23:22:14.142650+00:00"}
+{"id":"GHSA-jm85-8cpp-9cjc","axis":"advisories","repo":"adminneo-org/adminneo","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-20T13:45:01.188703+00:00"}

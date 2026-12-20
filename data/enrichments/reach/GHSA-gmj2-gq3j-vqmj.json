@@ -1,1 +1,1 @@
-{"id":"GHSA-gmj2-gq3j-vqmj","axis":"advisories","repo":"sparkle-project/Sparkle","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T23:18:30.486813+00:00"}
+{"id":"GHSA-gmj2-gq3j-vqmj","axis":"advisories","repo":"sparkle-project/Sparkle","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-20T13:40:38.217669+00:00"}

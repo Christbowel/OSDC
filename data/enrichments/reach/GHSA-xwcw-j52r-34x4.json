@@ -1,1 +1,1 @@
-{"id":"GHSA-xwcw-j52r-34x4","axis":"advisories","repo":"janephp/janephp","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T23:20:54.703772+00:00"}
+{"id":"GHSA-xwcw-j52r-34x4","axis":"advisories","repo":"janephp/janephp","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-20T13:43:28.215089+00:00"}

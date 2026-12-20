@@ -1,1 +1,1 @@
-{"id":"GHSA-xr87-hm5c-qpwp","axis":"advisories","repo":"faye/websocket-driver-ruby","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T23:18:54.625698+00:00"}
+{"id":"GHSA-xr87-hm5c-qpwp","axis":"advisories","repo":"faye/websocket-driver-ruby","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-20T13:41:03.343875+00:00"}
