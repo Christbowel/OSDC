@@ -1,1 +1,1 @@
-{"id":"GHSA-754j-98wh-57rf","axis":"advisories","repo":"swoosh/swoosh","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T23:23:54.421877+00:00"}
+{"id":"GHSA-754j-98wh-57rf","axis":"advisories","repo":"swoosh/swoosh","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-20T13:47:17.178348+00:00"}

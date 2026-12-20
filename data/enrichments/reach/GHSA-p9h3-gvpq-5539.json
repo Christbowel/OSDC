@@ -1,1 +1,1 @@
-{"id":"GHSA-p9h3-gvpq-5539","axis":"advisories","repo":"grokability/snipe-it","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T23:27:01.942006+00:00"}
+{"id":"GHSA-p9h3-gvpq-5539","axis":"advisories","repo":"grokability/snipe-it","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-20T13:50:58.626261+00:00"}
