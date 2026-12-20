@@ -1,1 +1,1 @@
-{"id":"GHSA-wwpr-jff3-395c","axis":"advisories","repo":"rgrove/crass","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T23:22:41.856374+00:00"}
+{"id":"GHSA-wwpr-jff3-395c","axis":"advisories","repo":"rgrove/crass","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-20T13:45:33.015795+00:00"}

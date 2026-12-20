@@ -1,1 +1,1 @@
-{"id":"GHSA-cpgf-5mjf-73p7","axis":"advisories","repo":"rails/rails-html-sanitizer","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T23:21:18.789045+00:00"}
+{"id":"GHSA-cpgf-5mjf-73p7","axis":"advisories","repo":"rails/rails-html-sanitizer","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-20T13:43:56.661977+00:00"}

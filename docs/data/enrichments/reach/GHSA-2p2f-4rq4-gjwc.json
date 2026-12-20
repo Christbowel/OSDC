@@ -1,1 +1,1 @@
-{"id":"GHSA-2p2f-4rq4-gjwc","axis":"advisories","repo":"rails/rails","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T23:21:33.149922+00:00"}
+{"id":"GHSA-2p2f-4rq4-gjwc","axis":"advisories","repo":"rails/rails","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-20T13:44:13.824574+00:00"}

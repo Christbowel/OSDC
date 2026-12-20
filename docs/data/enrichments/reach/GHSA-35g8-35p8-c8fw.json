@@ -1,1 +1,1 @@
-{"id":"GHSA-35g8-35p8-c8fw","axis":"advisories","repo":"Eugeny/russh","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T23:26:27.183805+00:00"}
+{"id":"GHSA-35g8-35p8-c8fw","axis":"advisories","repo":"Eugeny/russh","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-20T13:50:09.919371+00:00"}

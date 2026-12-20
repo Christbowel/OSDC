@@ -1,1 +1,1 @@
-{"id":"GHSA-9crm-g4mf-wc5j","axis":"advisories","repo":"sporkmonger/addressable","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T23:21:44.728579+00:00"}
+{"id":"GHSA-9crm-g4mf-wc5j","axis":"advisories","repo":"sporkmonger/addressable","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-20T13:44:26.517545+00:00"}

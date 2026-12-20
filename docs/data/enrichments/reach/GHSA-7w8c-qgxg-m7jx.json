@@ -1,1 +1,1 @@
-{"id":"GHSA-7w8c-qgxg-m7jx","axis":"advisories","repo":"librenms/librenms","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T23:30:23.881900+00:00"}
+{"id":"GHSA-7w8c-qgxg-m7jx","axis":"advisories","repo":"librenms/librenms","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-20T13:54:49.158269+00:00"}
