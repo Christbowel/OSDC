@@ -1,1 +1,1 @@
-{"id":"GHSA-gvrw-qqp5-jgc5","axis":"advisories","repo":"silverstripe/silverstripe-framework","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-12T23:30:16.226579+00:00"}
+{"id":"GHSA-gvrw-qqp5-jgc5","axis":"advisories","repo":"silverstripe/silverstripe-framework","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-20T13:54:40.138273+00:00"}
