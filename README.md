@@ -4,13 +4,60 @@
 <p>
 <a href="https://github.com/christbowel/osdc/actions/workflows/daily.yml"><img src="https://github.com/christbowel/osdc/actions/workflows/daily.yml/badge.svg" alt="Analysis"></a>
 <a href="https://github.com/christbowel/osdc/actions/workflows/render.yml"><img src="https://github.com/christbowel/osdc/actions/workflows/render.yml/badge.svg" alt="Render"></a>
-<a href="https://christbowel.github.io/OSDC"><img src="https://img.shields.io/badge/advisories-3677-blue" alt="Advisories"></a>
+<a href="https://christbowel.github.io/OSDC"><img src="https://img.shields.io/badge/advisories-3715-blue" alt="Advisories"></a>
 <a href="https://christbowel.github.io/OSDC"><img src="https://img.shields.io/badge/patterns-51-purple" alt="Patterns"></a>
 </p>
 <p>
 <a href="https://christbowel.github.io/OSDC">Live dashboard</a> · <a href="#how-it-works">How it works</a>
 </p>
 </div>
+<hr>
+<h3>GHSA-6454-5x88-m6jw</h3>
+<p>
+<code>CRITICAL 10.0</code> · 2026-12-22 · JavaScript<br>
+<code>vm2</code> · Pattern: <code>UNCLASSIFIED</code> · 1266x across ecosystem
+</p>
+<p><b>Root cause</b> : </p>
+<p><b>Impact</b> : </p>
+<p><b>Fix</b> : </p>
+<p>
+<a href="https://github.com/advisories/GHSA-6454-5x88-m6jw">Advisory</a> · <a href="https://github.com/patriksimek/vm2/commit/1cbbf3d2d17f3336cc0480b9157fe92b2b1d2f16">Commit</a>
+</p>
+<hr>
+<h3>GHSA-j89j-5m6r-cr2q</h3>
+<p>
+<code>CRITICAL 10.0</code> · 2026-12-22 · JavaScript<br>
+<code>vm2</code> · Pattern: <code>UNCLASSIFIED</code> · 1266x across ecosystem
+</p>
+<p><b>Root cause</b> : When sandbox code invoked a sloppy-mode host function with a nullish receiver, V8&#39;s OrdinaryCallBindThis substituted the host global object as the `this` value. The vm2 bridge failed to recognize and block this host global object when it crossed the bridge into the sandbox.</p>
+<p><b>Impact</b> : An attacker could achieve remote code execution (RCE) on the host by obtaining a reference to the host global object via sloppy-mode function `this` binding.</p>
+<details>
+<summary>Diff</summary>
+<pre lang="diff">if (!isHost &amp;&amp; other === otherGlobal) {
+	return undefined;
+}</pre>
+</details>
+<p><b>Fix</b> : The patch captures the realm&#39;s global object (`global`) and adds checks in the bridge&#39;s read-side chokepoints (for return values, catch bindings, and exception throwing) to deny and replace the other realm&#39;s global object with `undefined` when crossing from the host into the sandbox.</p>
+<p>
+<a href="https://github.com/advisories/GHSA-j89j-5m6r-cr2q">Advisory</a> · <a href="https://github.com/patriksimek/vm2/commit/3d701a5bb592783da4418b24f1b2b00180b60db5">Commit</a>
+</p>
+<hr>
+<h3>GHSA-jg5c-8mvg-5wph</h3>
+<p>
+<code>CRITICAL 10.0</code> · 2026-12-22 · JavaScript<br>
+<code>pnpm</code> · Pattern: <code>PATH_TRAVERSAL→FILE_WRITE</code> · 108x across ecosystem
+</p>
+<p><b>Root cause</b> : The virtual store path validation failed to account for directory traversal sequences (e.g., ../) within dependency manifest versions, allowing computed slot paths to resolve outside the intended store root.</p>
+<p><b>Impact</b> : An attacker could supply a specially crafted lockfile or dependency manifest to write arbitrary files outside of the virtual store directory during dependency restoration.</p>
+<details>
+<summary>Diff</summary>
+<pre lang="diff">- if !is_subdir(layout.package_store_dir(), &amp;layout.slot_dir(key)) {
++ if !layout.is_slot_contained(key) {</pre>
+</details>
+<p><b>Fix</b> : Replaced the basic subdirectory check with a robust containment validation method (`layout.is_slot_contained(key)`) that correctly detects and rejects traversal sequences in package versions before any directories are created.</p>
+<p>
+<a href="https://github.com/advisories/GHSA-jg5c-8mvg-5wph">Advisory</a> · <a href="https://github.com/pnpm/pnpm/commit/6bfdae0fbb280b0774e1e8a2cf75932692e81cf8">Commit</a>
+</p>
 <hr>
 <h3>GHSA-6mpw-63xj-mghh</h3>
 <p>
@@ -58,7 +105,7 @@
 <h3>GHSA-c4hm-4h84-2cf3</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-11-24 · JavaScript<br>
-<code>ruflo</code> · Pattern: <code>MISSING_AUTH→ENDPOINT</code> · 109x across ecosystem
+<code>ruflo</code> · Pattern: <code>MISSING_AUTH→ENDPOINT</code> · 111x across ecosystem
 </p>
 <p><b>Root cause</b> : The application allowed unauthenticated access to an endpoint that could execute &#39;dangerous&#39; tools, specifically &#39;terminal_execute&#39;, which provided shell access. This was due to a lack of proper authentication enforcement and a missing server-side gate for these sensitive tools.</p>
 <p><b>Impact</b> : An unauthenticated attacker could execute arbitrary commands on the server where the application was running, leading to full system compromise.</p>
@@ -148,7 +195,7 @@
 <h3>GHSA-p34x-fmph-9fjx</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-11-20 · Python<br>
-<code>flyto-core</code> · Pattern: <code>PATH_TRAVERSAL→FILE_WRITE</code> · 107x across ecosystem
+<code>flyto-core</code> · Pattern: <code>PATH_TRAVERSAL→FILE_WRITE</code> · 108x across ecosystem
 </p>
 <p><b>Root cause</b> : The application allowed user-controlled paths for file write operations without sufficient validation. An incomplete fix for a previous vulnerability (CVE-2026-67429) still permitted absolute paths or paths that bypassed simple &#39;..&#39; checks, leading to arbitrary file writes outside the intended sandbox directory.</p>
 <p><b>Impact</b> : An attacker could write arbitrary files to any location on the file system accessible by the application, potentially leading to remote code execution, denial of service, or data corruption.</p>
@@ -166,7 +213,7 @@
 <h3>GHSA-gfv3-m769-5xm3</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-11-17 · Python<br>
-<code>arize-phoenix</code> · Pattern: <code>UNSANITIZED_INPUT→TEMPLATE</code> · 35x across ecosystem
+<code>arize-phoenix</code> · Pattern: <code>UNSANITIZED_INPUT→TEMPLATE</code> · 36x across ecosystem
 </p>
 <p><b>Root cause</b> : The application used Python&#39;s `str.format` method with user-controlled template strings. This allowed attackers to craft special format strings (e.g., `{x.__class__.__init__.__globals__}`) to traverse object attributes, including &#39;private&#39; and &#39;dunder&#39; attributes, which are not intended for direct access.</p>
 <p><b>Impact</b> : An attacker could read sensitive process state, such as environment variables, secrets, or other internal configuration, potentially leading to information disclosure or further compromise.</p>
@@ -183,7 +230,7 @@
 <h3>GHSA-f8c7-rwf9-fmgm</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-10-19 · Python<br>
-<code>mercury</code> · Pattern: <code>MISSING_AUTH→ENDPOINT</code> · 109x across ecosystem
+<code>mercury</code> · Pattern: <code>MISSING_AUTH→ENDPOINT</code> · 111x across ecosystem
 </p>
 <p><b>Root cause</b> : The application&#39;s access control mechanism, specifically the `BLOCKED_PATTERNS` list, had a regular expression that was incorrectly terminated. This allowed requests to `/api/terminals` to bypass the intended blocking, making the endpoint accessible without proper authentication.</p>
 <p><b>Impact</b> : An unauthenticated attacker could access the `/api/terminals` endpoint, which is typically used for managing terminal sessions. This could lead to remote code execution by allowing the attacker to create and interact with arbitrary terminal sessions.</p>
@@ -292,7 +339,7 @@
 <h3>GHSA-3vgf-8m4q-q4qr</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-10-05 · JavaScript<br>
-<code>vm2</code> · Pattern: <code>PROTOTYPE_POLLUTION→OVERRIDE</code> · 48x across ecosystem
+<code>vm2</code> · Pattern: <code>PROTOTYPE_POLLUTION→OVERRIDE</code> · 49x across ecosystem
 </p>
 <p><b>Root cause</b> : The vm2 sandbox environment failed to properly protect the prototypes of host TypedArray and ArrayBuffer intrinsics, as well as various iterator prototypes. These prototypes were not included in the list of protected host objects, allowing sandbox code to modify their host-realm definitions.</p>
 <p><b>Impact</b> : An attacker could mutate host TypedArray and ArrayBuffer intrinsics, potentially leading to arbitrary code execution or other severe integrity violations outside the sandbox.</p>
@@ -384,7 +431,7 @@
 <h3>GHSA-5h3f-q97h-ccvc</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-10-05 · JavaScript<br>
-<code>vm2</code> · Pattern: <code>UNCLASSIFIED</code> · 1252x across ecosystem
+<code>vm2</code> · Pattern: <code>UNCLASSIFIED</code> · 1266x across ecosystem
 </p>
 <p><b>Root cause</b> : </p>
 <p><b>Impact</b> : </p>
@@ -396,7 +443,7 @@
 <h3>GHSA-88hf-g992-jg85</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-10-05 · JavaScript<br>
-<code>vm2</code> · Pattern: <code>PROTOTYPE_POLLUTION→OVERRIDE</code> · 48x across ecosystem
+<code>vm2</code> · Pattern: <code>PROTOTYPE_POLLUTION→OVERRIDE</code> · 49x across ecosystem
 </p>
 <p><b>Root cause</b> : The vm2 sandbox allowed an attacker to obtain raw host-realm prototype-reading functions (like `Object.prototype.__proto__` getter or `Object.getPrototypeOf`). By invoking these functions on a wrapped host object, the sandbox could pierce the flattened prototype chain enforced by the bridge, gaining access to intermediate host builtin prototypes (e.g., `EventEmitter.prototype`). These intermediate prototypes were not protected against modification, allowing the attacker to write a callable function onto them.</p>
 <p><b>Impact</b> : An attacker could achieve Remote Code Execution (RCE) by installing a malicious function on a shared host prototype (e.g., `EventEmitter.prototype.emit = fn`). When a host-side operation later invoked this function with a host `this` context, the attacker&#39;s code would execute outside the sandbox with host privileges.</p>
@@ -434,7 +481,7 @@
 <h3>GHSA-fcqc-726x-5wfc</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-10-05 · JavaScript<br>
-<code>vm2</code> · Pattern: <code>UNCLASSIFIED</code> · 1252x across ecosystem
+<code>vm2</code> · Pattern: <code>UNCLASSIFIED</code> · 1266x across ecosystem
 </p>
 <p><b>Root cause</b> : The vm2 sandbox allowed sandboxed code to access Node.js&#39;s shared Buffer pool. When a small Buffer was created, it would often be backed by a shared 64 KiB ArrayBuffer. The sandboxed code could then obtain a reference to this entire shared ArrayBuffer, allowing it to read and write memory outside its intended boundaries, including data from other host-realm buffers.</p>
 <p><b>Impact</b> : An attacker could achieve a full sandbox escape, leading to arbitrary read and write access to the host-realm memory. This could result in information disclosure (e.g., reading secrets, database rows) and integrity compromise (e.g., corrupting host data), effectively breaking the isolation provided by the sandbox.</p>
@@ -464,7 +511,7 @@
 <h3>GHSA-j3hm-6rg5-mchv</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-10-05 · JavaScript<br>
-<code>vm2</code> · Pattern: <code>INSECURE_DEFAULT→CONFIG</code> · 57x across ecosystem
+<code>vm2</code> · Pattern: <code>INSECURE_DEFAULT→CONFIG</code> · 58x across ecosystem
 </p>
 <p><b>Root cause</b> : The vm2 library, when configured with `require.external: true` but without an explicit `require.root`, allowed sandboxed code to use the host&#39;s `require()` function to load arbitrary paths. This effectively granted unrestricted access to the host filesystem and enabled full Remote Code Execution (RCE) because the sandboxed code could load and execute any module available to the host process.</p>
 <p><b>Impact</b> : An attacker could escape the sandbox, execute arbitrary code on the host system with the privileges of the vm2 process, and potentially access or manipulate host files.</p>
@@ -514,7 +561,7 @@
 <h3>GHSA-jqmf-mx4f-hfr6</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-10-02 · Python<br>
-<code>vibe-trading-ai</code> · Pattern: <code>MISSING_AUTH→ENDPOINT</code> · 109x across ecosystem
+<code>vibe-trading-ai</code> · Pattern: <code>MISSING_AUTH→ENDPOINT</code> · 111x across ecosystem
 </p>
 <p><b>Root cause</b> : The application had a &#39;dev mode&#39; where authentication was skipped if the API_AUTH_KEY environment variable was not set. This dev mode was not sufficiently restricted to local clients, allowing remote attackers to bypass authentication entirely if the key was unset. Additionally, several sensitive API endpoints lacked explicit authentication dependencies.</p>
 <p><b>Impact</b> : An unauthenticated remote attacker could access sensitive API endpoints, potentially leading to command execution, code injection, or Server-Side Request Forgery (SSRF) if the LLM-callable tools were enabled, or at minimum, information disclosure.</p>
@@ -555,7 +602,7 @@
 <h3>GHSA-v2f8-6655-7grj</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-10-02 · Python<br>
-<code>vibe-trading-ai</code> · Pattern: <code>MISSING_AUTH→ENDPOINT</code> · 109x across ecosystem
+<code>vibe-trading-ai</code> · Pattern: <code>MISSING_AUTH→ENDPOINT</code> · 111x across ecosystem
 </p>
 <p><b>Root cause</b> : The application&#39;s API endpoints lacked proper authentication checks, especially when the API_AUTH_KEY environment variable was not set. In &#39;dev mode&#39; (API_AUTH_KEY unset), the system incorrectly allowed unauthenticated access from non-local clients, treating them as local. Additionally, the comparison of API keys was not constant-time, potentially leaking information.</p>
 <p><b>Impact</b> : An unauthenticated attacker could access sensitive API endpoints, including those for file upload and potentially remote code execution (RCE) chains, leading to full system compromise.</p>
@@ -598,7 +645,7 @@
 <h3>GHSA-647f-g98j-qq25</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-10-01 · JavaScript<br>
-<code>vm2</code> · Pattern: <code>UNCLASSIFIED</code> · 1252x across ecosystem
+<code>vm2</code> · Pattern: <code>UNCLASSIFIED</code> · 1266x across ecosystem
 </p>
 <p><b>Root cause</b> : </p>
 <p><b>Impact</b> : </p>
@@ -710,7 +757,7 @@
 <h3>GHSA-g5f9-3xfg-p9mf</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-09-24 · Python<br>
-<code>decepticon-sdk</code> · Pattern: <code>UNCLASSIFIED</code> · 1252x across ecosystem
+<code>decepticon-sdk</code> · Pattern: <code>UNCLASSIFIED</code> · 1266x across ecosystem
 </p>
 <p><b>Root cause</b> : The vulnerability existed because attacker-controlled web crawl output, when composed into an LLM&#39;s context, could contain special-token literals (e.g., &lt;|im_start|&gt;, [INST]) that a self-hosted LLM tokenizer would parse as structural role delimiters. This allowed an attacker to forge system or operator turns, bypassing the intended quarantine envelope.</p>
 <p><b>Impact</b> : An attacker could achieve role-boundary forgery, making the LLM treat attacker-controlled input as authoritative system or operator instructions. This could lead to a full bypass of security controls and potentially arbitrary code execution or data exfiltration, depending on the LLM&#39;s capabilities and downstream integrations.</p>
@@ -839,7 +886,7 @@
 <h3>GHSA-vh22-h7hf-www7</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-09-03 · Go<br>
-<code>github.com/siyuan-note/siyuan/kernel</code> · Pattern: <code>UNCLASSIFIED</code> · 1252x across ecosystem
+<code>github.com/siyuan-note/siyuan/kernel</code> · Pattern: <code>UNCLASSIFIED</code> · 1266x across ecosystem
 </p>
 <p><b>Root cause</b> : </p>
 <p><b>Impact</b> : </p>
@@ -851,7 +898,7 @@
 <h3>GHSA-x2rj-828p-hx9m</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-08-21 · Python<br>
-<code>xinference</code> · Pattern: <code>UNSANITIZED_INPUT→COMMAND</code> · 156x across ecosystem
+<code>xinference</code> · Pattern: <code>UNSANITIZED_INPUT→COMMAND</code> · 157x across ecosystem
 </p>
 <p><b>Root cause</b> : The application used the unsafe `eval()` function to parse tool-call arguments from untrusted model outputs. An attacker could craft a malicious string that, when evaluated by `eval()`, would execute arbitrary Python code on the server.</p>
 <p><b>Impact</b> : An attacker could achieve full remote code execution on the server hosting the Xinference application, leading to complete system compromise.</p>
@@ -918,7 +965,7 @@
 <h3>GHSA-p849-8hwh-84j9</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-07-31 · JavaScript<br>
-<code>@nocobase/plugin-notification-in-app-message</code> · Pattern: <code>UNCLASSIFIED</code> · 1252x across ecosystem
+<code>@nocobase/plugin-notification-in-app-message</code> · Pattern: <code>UNCLASSIFIED</code> · 1266x across ecosystem
 </p>
 <p><b>Root cause</b> : </p>
 <p><b>Impact</b> : </p>
@@ -930,7 +977,7 @@
 <h3>GHSA-2956-977x-2w3r</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-07-30 · Python<br>
-<code>flyto-core</code> · Pattern: <code>PATH_TRAVERSAL→FILE_WRITE</code> · 107x across ecosystem
+<code>flyto-core</code> · Pattern: <code>PATH_TRAVERSAL→FILE_WRITE</code> · 108x across ecosystem
 </p>
 <p><b>Root cause</b> : The application allowed an attacker to control both the target file path and its base directory when writing files. The existing path traversal check was ineffective because it validated the output path against a caller-supplied output directory, which an attacker could manipulate to bypass the check and write files outside the intended sandbox.</p>
 <p><b>Impact</b> : An attacker could write arbitrary files to any location on the file system where the application has write permissions, potentially leading to remote code execution, data corruption, or denial of service.</p>
@@ -953,7 +1000,7 @@
 <h3>GHSA-4p3g-4hcj-wpvx</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-07-29 · Go<br>
-<code>github.com/prebid/prebid-server</code> · Pattern: <code>SSRF→INTERNAL_ACCESS</code> · 162x across ecosystem
+<code>github.com/prebid/prebid-server</code> · Pattern: <code>SSRF→INTERNAL_ACCESS</code> · 163x across ecosystem
 </p>
 <p><b>Root cause</b> : The application was vulnerable to Server-Side Request Forgery (SSRF) because it constructed outbound HTTP requests using user-controlled input (e.g., &#39;endpoint&#39;, &#39;host&#39;, &#39;account&#39;) without sufficient validation. An attacker could manipulate these parameters to make the server send requests to arbitrary internal or external hosts.</p>
 <p><b>Impact</b> : An attacker could force the Prebid Server to make requests to internal network resources, potentially extracting sensitive data from the host environment (e.g., cloud metadata, internal services) or bypassing firewall rules.</p>
@@ -988,7 +1035,7 @@
 <h3>GHSA-f25v-x6vr-962g</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-07-24 · PHP<br>
-<code>pheditor/pheditor</code> · Pattern: <code>MISSING_AUTH→ENDPOINT</code> · 109x across ecosystem
+<code>pheditor/pheditor</code> · Pattern: <code>MISSING_AUTH→ENDPOINT</code> · 111x across ecosystem
 </p>
 <p><b>Root cause</b> : The vulnerability existed because the application had a hardcoded default password &#39;admin&#39; which, when set, triggered a forced password change flow. During this flow, the application did not verify the current password provided by the user against the actual stored password. Instead, it only checked if the submitted password was &#39;admin&#39; (which was hardcoded into a hidden input field in the password change form), allowing an attacker to bypass authentication and set a new password without knowing the original one.</p>
 <p><b>Impact</b> : An attacker could completely bypass the authentication mechanism, gain administrative access to the Pheditor application, and potentially execute arbitrary code or modify files on the server, leading to full system compromise.</p>
@@ -1016,7 +1063,7 @@
 <h3>GHSA-w28w-gp39-m4p6</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-07-24 · JavaScript<br>
-<code>@prompty/core</code> · Pattern: <code>UNSANITIZED_INPUT→TEMPLATE</code> · 35x across ecosystem
+<code>@prompty/core</code> · Pattern: <code>UNSANITIZED_INPUT→TEMPLATE</code> · 36x across ecosystem
 </p>
 <p><b>Root cause</b> : The Nunjucks templating engine was used to render user-controlled templates and inputs without sufficient sanitization or sandboxing. This allowed attackers to access and invoke dangerous properties and methods (like `__proto__`, `constructor`, `prototype`) through template expressions, leading to arbitrary code execution.</p>
 <p><b>Impact</b> : An attacker could achieve remote code execution on the server by injecting malicious template code, potentially compromising the entire system.</p>
@@ -1133,7 +1180,7 @@
 <h3>GHSA-v5px-423j-pf7p</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-07-08 · Go<br>
-<code>github.com/nuclio/nuclio</code> · Pattern: <code>UNCLASSIFIED</code> · 1252x across ecosystem
+<code>github.com/nuclio/nuclio</code> · Pattern: <code>UNCLASSIFIED</code> · 1266x across ecosystem
 </p>
 <p><b>Root cause</b> : </p>
 <p><b>Impact</b> : </p>
@@ -1203,7 +1250,7 @@
 <h3>GHSA-c39w-43gm-34h5</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-06-23 · Go<br>
-<code>gogs.io/gogs</code> · Pattern: <code>UNCLASSIFIED</code> · 1252x across ecosystem
+<code>gogs.io/gogs</code> · Pattern: <code>UNCLASSIFIED</code> · 1266x across ecosystem
 </p>
 <p><b>Root cause</b> : </p>
 <p><b>Impact</b> : </p>
@@ -1215,7 +1262,7 @@
 <h3>GHSA-76w7-j9cq-rx2j</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-05-29 · JavaScript<br>
-<code>vm2</code> · Pattern: <code>UNCLASSIFIED</code> · 1252x across ecosystem
+<code>vm2</code> · Pattern: <code>UNCLASSIFIED</code> · 1266x across ecosystem
 </p>
 <p><b>Root cause</b> : </p>
 <p><b>Impact</b> : </p>
@@ -1227,7 +1274,7 @@
 <h3>GHSA-m4wx-m65x-ghrr</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-05-29 · JavaScript<br>
-<code>vm2</code> · Pattern: <code>UNCLASSIFIED</code> · 1252x across ecosystem
+<code>vm2</code> · Pattern: <code>UNCLASSIFIED</code> · 1266x across ecosystem
 </p>
 <p><b>Root cause</b> : </p>
 <p><b>Impact</b> : </p>
@@ -1239,7 +1286,7 @@
 <h3>GHSA-rp36-8xq3-r6c4</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-05-29 · JavaScript<br>
-<code>vm2</code> · Pattern: <code>UNCLASSIFIED</code> · 1252x across ecosystem
+<code>vm2</code> · Pattern: <code>UNCLASSIFIED</code> · 1266x across ecosystem
 </p>
 <p><b>Root cause</b> : The vm2 sandbox failed to properly denylist certain Node.js built-in modules and their subpaths, specifically &#39;process&#39; and &#39;inspector/promises&#39;. This allowed an attacker to bypass the sandbox&#39;s security mechanisms by requiring these modules, which provide direct access to host system capabilities.</p>
 <p><b>Impact</b> : An attacker could execute arbitrary code on the host system, completely escaping the sandbox environment and gaining full control over the application running the vm2 instance.</p>
@@ -1284,7 +1331,7 @@
 <h3>GHSA-v6mx-mf47-r5wg</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-05-29 · JavaScript<br>
-<code>vm2</code> · Pattern: <code>UNCLASSIFIED</code> · 1252x across ecosystem
+<code>vm2</code> · Pattern: <code>UNCLASSIFIED</code> · 1266x across ecosystem
 </p>
 <p><b>Root cause</b> : </p>
 <p><b>Impact</b> : </p>
@@ -1330,7 +1377,7 @@
 <h3>GHSA-3258-qmv8-frp3</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-05-08 · Go<br>
-<code>github.com/free5gc/smf</code> · Pattern: <code>MISSING_AUTH→ENDPOINT</code> · 109x across ecosystem
+<code>github.com/free5gc/smf</code> · Pattern: <code>MISSING_AUTH→ENDPOINT</code> · 111x across ecosystem
 </p>
 <p><b>Root cause</b> : The free5GC SMF&#39;s UPI management interface was not protected by any authentication middleware. This allowed unauthenticated requests to reach the underlying handlers for reading and writing topology information.</p>
 <p><b>Impact</b> : An unauthenticated attacker could perform read and write operations on the SMF&#39;s UPI topology, potentially disrupting network operations or gaining unauthorized access to sensitive network configuration.</p>
@@ -1356,7 +1403,7 @@
 <h3>GHSA-q6mh-rqwh-g786</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-05-07 · Go<br>
-<code>github.com/enchant97/note-mark/backend</code> · Pattern: <code>INSECURE_DEFAULT→CONFIG</code> · 57x across ecosystem
+<code>github.com/enchant97/note-mark/backend</code> · Pattern: <code>INSECURE_DEFAULT→CONFIG</code> · 58x across ecosystem
 </p>
 <p><b>Root cause</b> : The application allowed a JWT secret to be configured without a minimum length validation. This meant that a short, easily guessable secret could be used, making JWT tokens vulnerable to brute-force attacks.</p>
 <p><b>Impact</b> : An attacker could brute-force the weak JWT secret, forge valid authentication tokens, and achieve full account takeover for any user, including administrative accounts.</p>
@@ -1373,7 +1420,7 @@
 <h3>GHSA-246w-jgmq-88fg</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-04-22 · Go<br>
-<code>github.com/jkroepke/openvpn-auth-oauth2</code> · Pattern: <code>MISSING_AUTH→ENDPOINT</code> · 109x across ecosystem
+<code>github.com/jkroepke/openvpn-auth-oauth2</code> · Pattern: <code>MISSING_AUTH→ENDPOINT</code> · 111x across ecosystem
 </p>
 <p><b>Root cause</b> : The application incorrectly returned &#39;FUNC_SUCCESS&#39; even when a client&#39;s authentication was explicitly denied or an error occurred during the authentication process. This misinterpretation of the return code by OpenVPN led to clients being granted access despite failing authentication.</p>
 <p><b>Impact</b> : An attacker could gain unauthorized access to the VPN without providing valid credentials, effectively bypassing the entire authentication mechanism.</p>
@@ -1426,7 +1473,7 @@
 <h3>GHSA-9cp7-j3f8-p5jx</h3>
 <p>
 <code>CRITICAL 10.0</code> · 2026-04-10 · Go<br>
-<code>github.com/daptin/daptin</code> · Pattern: <code>PATH_TRAVERSAL→FILE_WRITE</code> · 107x across ecosystem
+<code>github.com/daptin/daptin</code> · Pattern: <code>PATH_TRAVERSAL→FILE_WRITE</code> · 108x across ecosystem
 </p>
 <p><b>Root cause</b> : The application allowed user-supplied filenames and archive entry names to be used directly in file system operations (e.g., `filepath.Join`, `os.OpenFile`, `os.MkdirAll`) without sufficient sanitization. This enabled attackers to manipulate file paths using `../` sequences or absolute paths.</p>
 <p><b>Impact</b> : An unauthenticated attacker could write arbitrary files to arbitrary locations on the server&#39;s file system, potentially leading to remote code execution, data corruption, or denial of service. In the case of Zip Slip, files within an uploaded archive could be extracted outside the intended directory.</p>
@@ -1452,96 +1499,6 @@
 <p><b>Fix</b> : The patch introduces robust path sanitization by using `filepath.Clean` and then iteratively stripping any leading `..` components from user-supplied filenames and archive entry names. This ensures that all file system operations are constrained to the intended directories.</p>
 <p>
 <a href="https://github.com/advisories/GHSA-9cp7-j3f8-p5jx">Advisory</a> · <a href="https://github.com/daptin/daptin/commit/8d626bbb14f82160a08cbca53e0749f475f5742c">Commit</a>
-</p>
-<hr>
-<h3>GHSA-fvcv-3m26-pcqx</h3>
-<p>
-<code>CRITICAL 10.0</code> · 2026-04-10 · JavaScript<br>
-<code>axios</code> · Pattern: <code>UNSANITIZED_INPUT→HEADER</code> · 32x across ecosystem
-</p>
-<p><b>Root cause</b> : The Axios library did not properly sanitize header values, allowing newline characters (CRLF) to be injected. This meant that an attacker could append arbitrary headers or even inject a new HTTP request body by including these characters in a user-controlled header value.</p>
-<p><b>Impact</b> : An attacker could inject arbitrary HTTP headers, potentially leading to SSRF (Server-Side Request Forgery) against cloud metadata endpoints or other internal services, and could also manipulate the request body.</p>
-<details>
-<summary>Diff</summary>
-<pre lang="diff">--- a/lib/core/AxiosHeaders.js
-+++ b/lib/core/AxiosHeaders.js
-@@ -5,18 +5,49 @@ import parseHeaders from &#39;../helpers/parseHeaders.js&#39;;
- 
- const $internals = Symbol(&#39;internals&#39;);
- 
-+const isValidHeaderValue = (value) =&gt; !/[
-]/.test(value);
-+
-+function assertValidHeaderValue(value, header) {
-+  if (value === false || value == null) {
-+    return;
-+  }
-+
-+  if (utils.isArray(value)) {
-+    value.forEach((v) =&gt; assertValidHeaderValue(v, header));
-+    return;
-+  }
-+
-+  if (!isValidHeaderValue(String(value))) {
-+    throw new Error(`Invalid character in header content [&#34;${header}&#34;]`);
-+  }
-+}
- 
- function normalizeValue(value) {
-   if (value === false || value == null) {
-     return value;
-   }
- 
--  return utils.isArray(value)
--    ? value.map(normalizeValue)
--    : String(value).replace(/[
-]+$/, &#39;&#39;);
-+  return utils.isArray(value) ? value.map(normalizeValue) : stripTrailingCRLF(String(value));
- }
- 
- function parseTokens(str) {
-@@ -98,6 +129,7 @@ class AxiosHeaders {
-         _rewrite === true ||
-         (_rewrite === undefined &amp;&amp; self[key] !== false)
-       ) {
-+        assertValidHeaderValue(_value, _header);
-         self[key || _header] = normalizeValue(_value);
-       }
-     }</pre>
-</details>
-<p><b>Fix</b> : The patch introduces a `isValidHeaderValue` function to explicitly check for and disallow newline characters (CRLF) in header values. It also adds an `assertValidHeaderValue` function to enforce this validation before header values are set, preventing header injection.</p>
-<p>
-<a href="https://github.com/advisories/GHSA-fvcv-3m26-pcqx">Advisory</a> · <a href="https://github.com/axios/axios/commit/363185461b90b1b78845dc8a99a1f103d9b122a1">Commit</a>
-</p>
-<hr>
-<h3>GHSA-r7g8-78wq-m666</h3>
-<p>
-<code>CRITICAL 9.9</code> · 2026-12-11 · Go<br>
-<code>github.com/kubeflow/hub</code> · Pattern: <code>MISSING_AUTHZ→RESOURCE</code> · 177x across ecosystem
-</p>
-<p><b>Root cause</b> : The application performed authorization checks against one namespace parameter, but executed operations using a different namespace parameter supplied via query string or request payload. This allowed users to bypass namespace isolation and access or modify resources belonging to other tenants.</p>
-<p><b>Impact</b> : An attacker could read, create, update, or delete model transfer jobs and access catalog resources in arbitrary namespaces, leading to unauthorized cross-tenant data access and manipulation.</p>
-<details>
-<summary>Diff</summary>
-<pre lang="diff">jobNamespace := r.URL.Query().Get(&#34;jobNamespace&#34;)
-+	if err := ensureNamespaceMatch(namespace, jobNamespace); err != nil {
-+		app.forbiddenResponse(w, r, err.Error())</pre>
-</details>
-<p><b>Fix</b> : Added a validation function &#39;ensureNamespaceMatch&#39; to check that the operated namespace matches the authorized namespace for model transfer job handlers, and added proper authorization middleware to catalog routes.</p>
-<p>
-<a href="https://github.com/advisories/GHSA-r7g8-78wq-m666">Advisory</a> · <a href="https://github.com/kubeflow/hub/commit/4bbb86556300f8708eabe13abdd08e7124aececf">Commit</a>
-</p>
-<hr>
-<h3>GHSA-47w9-6r3f-938g</h3>
-<p>
-<code>CRITICAL 9.9</code> · 2026-11-06 · Go<br>
-<code>github.com/canonical/lxd</code> · Pattern: <code>UNCLASSIFIED</code> · 1252x across ecosystem
-</p>
-<p><b>Root cause</b> : </p>
-<p><b>Impact</b> : </p>
-<p><b>Fix</b> : </p>
-<p>
-<a href="https://github.com/advisories/GHSA-47w9-6r3f-938g">Advisory</a> · <a href="https://github.com/canonical/lxd/commit/5aac658c888d52e3a2480a8f879799ac643fdc49">Commit</a>
 </p>
 <hr>
 <h2 id="how-it-works">How it works</h2>
@@ -1579,9 +1536,9 @@
 <summary>Stats</summary>
 <table>
 <tr><th>Metric</th><th>Value</th></tr>
-<tr><td>Total advisories</td><td>3677</td></tr>
+<tr><td>Total advisories</td><td>3715</td></tr>
 <tr><td>Unique patterns</td><td>51</td></tr>
-<tr><td>Pending</td><td>118</td></tr>
+<tr><td>Pending</td><td>128</td></tr>
 <tr><td>Last updated</td><td>2026-12-22</td></tr>
 </table>
 </details>
