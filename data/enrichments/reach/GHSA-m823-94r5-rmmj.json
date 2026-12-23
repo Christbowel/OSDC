@@ -1,1 +1,1 @@
-{"id":"GHSA-m823-94r5-rmmj","axis":"advisories","repo":"markevans/dragonfly","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-16T03:05:49.347065+00:00"}
+{"id":"GHSA-m823-94r5-rmmj","axis":"advisories","repo":"markevans/dragonfly","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-23T15:07:42.428663+00:00"}
