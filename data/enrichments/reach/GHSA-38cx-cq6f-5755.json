@@ -1,1 +1,1 @@
-{"id":"GHSA-38cx-cq6f-5755","axis":"advisories","repo":"symfony/symfony","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-17T14:44:01.251108+00:00"}
+{"id":"GHSA-38cx-cq6f-5755","axis":"advisories","repo":"symfony/symfony","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-24T15:13:15.872357+00:00"}
