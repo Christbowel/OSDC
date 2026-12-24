@@ -1,1 +1,1 @@
-{"id":"GHSA-4x9g-vw65-vvf9","axis":"advisories","repo":"getgrav/grav","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-17T14:36:45.771853+00:00"}
+{"id":"GHSA-4x9g-vw65-vvf9","axis":"advisories","repo":"getgrav/grav","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-24T15:05:31.985909+00:00"}

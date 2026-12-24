@@ -1,1 +1,1 @@
-{"id":"GHSA-2mhj-fhvg-v428","axis":"advisories","repo":"pimcore/pimcore","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-17T14:36:46.533063+00:00"}
+{"id":"GHSA-2mhj-fhvg-v428","axis":"advisories","repo":"pimcore/pimcore","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-24T15:05:32.677600+00:00"}

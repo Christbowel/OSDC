@@ -1,1 +1,1 @@
-{"id":"GHSA-c94f-87xg-65wf","axis":"advisories","repo":"silverstripe/silverstripe-framework","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-17T14:35:00.057694+00:00"}
+{"id":"GHSA-c94f-87xg-65wf","axis":"advisories","repo":"silverstripe/silverstripe-framework","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-24T15:03:26.825653+00:00"}
