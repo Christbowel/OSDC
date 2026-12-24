@@ -1,1 +1,1 @@
-{"id":"GHSA-ggxf-9f6j-w742","axis":"advisories","repo":"diesel-rs/diesel","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-17T14:40:54.232928+00:00"}
+{"id":"GHSA-ggxf-9f6j-w742","axis":"advisories","repo":"diesel-rs/diesel","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-24T15:09:53.857735+00:00"}

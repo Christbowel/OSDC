@@ -1,1 +1,1 @@
-{"id":"GHSA-mmj4-63m4-r6h5","axis":"advisories","repo":"codeigniter4/CodeIgniter4","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-17T14:36:55.701887+00:00"}
+{"id":"GHSA-mmj4-63m4-r6h5","axis":"advisories","repo":"codeigniter4/CodeIgniter4","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-24T15:05:42.702618+00:00"}

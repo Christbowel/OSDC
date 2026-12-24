@@ -1,1 +1,1 @@
-{"id":"GHSA-2p26-p43x-fhp8","axis":"advisories","repo":"elixir-mint/mint","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-17T14:41:32.976368+00:00"}
+{"id":"GHSA-2p26-p43x-fhp8","axis":"advisories","repo":"elixir-mint/mint","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-24T15:10:36.289237+00:00"}

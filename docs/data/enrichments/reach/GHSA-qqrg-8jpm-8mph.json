@@ -1,1 +1,1 @@
-{"id":"GHSA-qqrg-8jpm-8mph","axis":"advisories","repo":"silverstripe/silverstripe-framework","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-17T14:35:17.031740+00:00"}
+{"id":"GHSA-qqrg-8jpm-8mph","axis":"advisories","repo":"silverstripe/silverstripe-framework","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-24T15:03:49.685355+00:00"}
