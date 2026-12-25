@@ -1,1 +1,1 @@
-{"id":"GHSA-8474-xrp6-wh69","axis":"advisories","repo":"rails/rails","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-18T14:18:25.160989+00:00"}
+{"id":"GHSA-8474-xrp6-wh69","axis":"advisories","repo":"rails/rails","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-25T15:04:32.013975+00:00"}
