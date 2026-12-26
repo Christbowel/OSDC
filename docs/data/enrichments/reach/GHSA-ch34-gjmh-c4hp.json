@@ -1,1 +1,1 @@
-{"id":"GHSA-ch34-gjmh-c4hp","axis":"advisories","repo":"laravel/framework","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-19T13:31:28.538241+00:00"}
+{"id":"GHSA-ch34-gjmh-c4hp","axis":"advisories","repo":"laravel/framework","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-26T14:25:41.451046+00:00"}
