@@ -1,1 +1,1 @@
-{"id":"GHSA-cpvr-w4j5-2mpg","axis":"advisories","repo":"GNOME/librsvg","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-20T13:46:30.785700+00:00"}
+{"id":"GHSA-cpvr-w4j5-2mpg","axis":"advisories","repo":"GNOME/librsvg","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-27T14:50:52.437157+00:00"}
