@@ -1,1 +1,1 @@
-{"id":"GHSA-86wm-r4c5-2rc9","axis":"advisories","repo":"square/wire","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-20T13:51:38.418828+00:00"}
+{"id":"GHSA-86wm-r4c5-2rc9","axis":"advisories","repo":"square/wire","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-27T14:56:06.305544+00:00"}
