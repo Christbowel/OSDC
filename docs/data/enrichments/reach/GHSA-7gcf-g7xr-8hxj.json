@@ -1,1 +1,1 @@
-{"id":"GHSA-7gcf-g7xr-8hxj","axis":"advisories","repo":"jonasbb/serde_with","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-24T15:10:13.419455+00:00"}
+{"id":"GHSA-7gcf-g7xr-8hxj","axis":"advisories","repo":"jonasbb/serde_with","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-31T15:46:20.558920+00:00"}
