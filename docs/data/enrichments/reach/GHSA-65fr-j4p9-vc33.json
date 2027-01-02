@@ -1,1 +1,1 @@
-{"id":"GHSA-65fr-j4p9-vc33","axis":"advisories","repo":"mongodb/mongo-php-library","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-26T14:31:28.043418+00:00"}
+{"id":"GHSA-65fr-j4p9-vc33","axis":"advisories","repo":"mongodb/mongo-php-library","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2027-01-02T14:53:06.999078+00:00"}

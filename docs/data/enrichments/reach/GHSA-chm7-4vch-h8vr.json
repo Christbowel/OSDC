@@ -1,1 +1,1 @@
-{"id":"GHSA-chm7-4vch-h8vr","axis":"advisories","repo":"TYPO3/typo3","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-26T14:35:16.361421+00:00"}
+{"id":"GHSA-chm7-4vch-h8vr","axis":"advisories","repo":"TYPO3/typo3","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2027-01-02T14:57:15.275345+00:00"}

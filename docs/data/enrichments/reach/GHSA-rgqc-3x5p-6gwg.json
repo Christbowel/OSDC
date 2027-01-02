@@ -1,1 +1,1 @@
-{"id":"GHSA-rgqc-3x5p-6gwg","axis":"advisories","repo":"rust-postgres/rust-postgres","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-26T14:33:03.349206+00:00"}
+{"id":"GHSA-rgqc-3x5p-6gwg","axis":"advisories","repo":"rust-postgres/rust-postgres","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2027-01-02T14:54:48.990512+00:00"}

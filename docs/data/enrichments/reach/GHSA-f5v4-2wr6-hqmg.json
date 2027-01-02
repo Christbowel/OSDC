@@ -1,1 +1,1 @@
-{"id":"GHSA-f5v4-2wr6-hqmg","axis":"advisories","repo":"Eugeny/russh","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-26T14:38:47.253512+00:00"}
+{"id":"GHSA-f5v4-2wr6-hqmg","axis":"advisories","repo":"Eugeny/russh","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2027-01-02T15:01:17.112538+00:00"}

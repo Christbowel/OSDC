@@ -1,1 +1,1 @@
-{"id":"GHSA-55rj-x2vc-4whq","axis":"advisories","repo":"symfony/symfony","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-26T14:36:04.129025+00:00"}
+{"id":"GHSA-55rj-x2vc-4whq","axis":"advisories","repo":"symfony/symfony","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2027-01-02T14:58:11.755531+00:00"}

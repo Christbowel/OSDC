@@ -1,1 +1,1 @@
-{"id":"GHSA-xv9w-7v6q-hpjh","axis":"advisories","repo":"fluent/fluent-plugin-s3","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-26T14:34:17.518027+00:00"}
+{"id":"GHSA-xv9w-7v6q-hpjh","axis":"advisories","repo":"fluent/fluent-plugin-s3","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2027-01-02T14:56:08.686094+00:00"}

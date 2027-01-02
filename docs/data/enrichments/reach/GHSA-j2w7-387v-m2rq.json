@@ -1,1 +1,1 @@
-{"id":"GHSA-j2w7-387v-m2rq","axis":"advisories","repo":"PHPOffice/PhpSpreadsheet","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-26T14:27:15.811510+00:00"}
+{"id":"GHSA-j2w7-387v-m2rq","axis":"advisories","repo":"PHPOffice/PhpSpreadsheet","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2027-01-02T14:48:24.069964+00:00"}

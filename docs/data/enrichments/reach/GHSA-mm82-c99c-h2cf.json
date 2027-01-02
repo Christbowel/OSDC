@@ -1,1 +1,1 @@
-{"id":"GHSA-mm82-c99c-h2cf","axis":"advisories","repo":"symfony/ux","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-26T14:34:45.327193+00:00"}
+{"id":"GHSA-mm82-c99c-h2cf","axis":"advisories","repo":"symfony/ux","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2027-01-02T14:56:41.596200+00:00"}
