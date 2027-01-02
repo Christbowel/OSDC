@@ -1,1 +1,1 @@
-{"id":"GHSA-87pf-fpwv-p7m7","axis":"advisories","repo":"ruby/net-imap","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-26T14:38:18.313749+00:00"}
+{"id":"GHSA-87pf-fpwv-p7m7","axis":"advisories","repo":"ruby/net-imap","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2027-01-02T15:00:43.594571+00:00"}
