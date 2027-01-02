@@ -1,1 +1,1 @@
-{"id":"GHSA-vjf8-9fx6-mv6x","axis":"advisories","repo":"TritonVM/triton-vm","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2026-12-26T14:33:34.678083+00:00"}
+{"id":"GHSA-vjf8-9fx6-mv6x","axis":"advisories","repo":"TritonVM/triton-vm","package":null,"downloads":null,"dependents":null,"blast_radius":{"score":0,"tier":"UNKNOWN","factors":[]},"enriched_at":"2027-01-02T14:55:20.967973+00:00"}
